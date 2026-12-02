@@ -9,10 +9,10 @@ Volunteers at the front desk of small food pantries and community centers have t
 **Core promise:** Only recommend resources from the org's own vetted list, cite each one, and never invent a resource.
 
 ## M0 discovery notes (fill in yourself)
-- **User story:** _Who is the volunteer, and what's stressful about the moment a client asks for help?_
-- **Common needs that walk in the door:** _e.g., food tonight, rent help, diapers, SNAP sign-up…_
-- **Real-world input:** _Anyone at a pantry or community center you talked to, and what you learned_
-- **My personal "why":** _Specific, in my own words_
+- **User story:** _The volunteer is probably a member of a non profit or community center, and they may be dealing with someone who speaks a different language than them and is stressed out because they need essentials immediately?_
+- **Common needs that walk in the door:** _food tonight, rent help, diapers, SNAP sign-up…_
+- **Real-world input:** _I am not able to get this_
+- **My personal "why":** _I believe that for a more equitable society we need to provide essentials to those who would otherwise be unable to procure them on their own. This helps close the gap of resource disparity so that those in need can focus on larger scale problems instead of wondering where food and shelter will come from._
 
 ## MVP scope (must have)
 - A volunteer describes the need in plain language (household size, ZIP, language, need, timing)
