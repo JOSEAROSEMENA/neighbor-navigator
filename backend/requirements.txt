@@ -1,0 +1,10 @@
+# Web server
+fastapi>=0.162,<1
+uvicorn[standard]>=0.54,<1
+# Claude API (2.x is the current major version)
+anthropic>=2.16,<3
+# Loads ANTHROPIC_API_KEY from backend/.env
+python-dotenv>=1.2,<2
+# Tests (FastAPI's TestClient needs httpx)
+pytest>=9,<10
+httpx>=0.29,<1

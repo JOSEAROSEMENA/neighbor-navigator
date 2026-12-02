@@ -1,6 +1,6 @@
 # Project Plan: Neighbor Navigator
 
-_Status: **Milestone 0 (Discovery), not started**_
+_Status: **M1 done. M2 (Backend) code and tests done with a fake Claude; one live API check left. M0 notes in progress.**_
 
 ## Problem
 Volunteers at the front desk of small food pantries and community centers have trouble matching a client to the right local food, housing, or benefits resource. The information sits in an outdated spreadsheet or in one experienced person's head.
@@ -33,7 +33,7 @@ Volunteers at the front desk of small food pantries and community centers have t
 
 ## Milestones (~30–40 hrs total)
 - [ ] **M0 Discovery (2–3h):** User story, 5 real intake questions, talk to one real person if possible
-- [ ] **M1 Data (2–3h):** CSV schema + ~40 realistic fake resources in `data/resources.csv`
+- [x] **M1 Data (2–3h):** CSV schema + ~40 realistic fake resources in `data/resources.csv`
 - [ ] **M2 Backend (6–8h):** FastAPI app, `search_resources` function, Claude tool-use loop, ID validation, error handling, basic tests
 - [ ] **M3 Evals (2–3h):** ~15 test queries, including no-match, out-of-area, a Spanish request, and prompt-injection attempts; a run script
 - [ ] **M4 React UI (8–10h):** Form, result cards, states, copy-summary button, language toggle, accessibility basics
