@@ -1,0 +1,45 @@
+# Project Plan: Neighbor Navigator
+
+_Status: **Milestone 0 (Discovery), not started**_
+
+## Problem
+Volunteers at the front desk of small food pantries and community centers have trouble matching a client to the right local food, housing, or benefits resource. The information sits in an outdated spreadsheet or in one experienced person's head.
+
+**User:** A part-time or new intake volunteer.
+**Core promise:** Only recommend resources from the org's own vetted list, cite each one, and never invent a resource.
+
+## M0 discovery notes (fill in yourself)
+- **User story:** _Who is the volunteer, and what's stressful about the moment a client asks for help?_
+- **Common needs that walk in the door:** _e.g., food tonight, rent help, diapers, SNAP sign-up…_
+- **Real-world input:** _Anyone at a pantry or community center you talked to, and what you learned_
+- **My personal "why":** _Specific, in my own words_
+
+## MVP scope (must have)
+- A volunteer describes the need in plain language (household size, ZIP, language, need, timing)
+- The app returns 1–5 matching resources from the CSV, each with "why this matches" and a source citation
+- A clear "no good match found" state instead of guessing
+- A client-friendly summary the volunteer can copy, in English or Spanish
+- Loading, error, and empty states; mobile-friendly; a visible note that AI is in use
+- An eval set of ~15 test queries with expected behavior
+
+## Later (only if the MVP is done)
+- Sending results by SMS
+- An admin page for editing resources
+- Map view
+- More languages
+- Usage analytics
+- Login/auth
+- "Last verified" staleness warnings
+
+## Milestones (~30–40 hrs total)
+- [ ] **M0 Discovery (2–3h):** User story, 5 real intake questions, talk to one real person if possible
+- [ ] **M1 Data (2–3h):** CSV schema + ~40 realistic fake resources in `data/resources.csv`
+- [ ] **M2 Backend (6–8h):** FastAPI app, `search_resources` function, Claude tool-use loop, ID validation, error handling, basic tests
+- [ ] **M3 Evals (2–3h):** ~15 test queries, including no-match, out-of-area, a Spanish request, and prompt-injection attempts; a run script
+- [ ] **M4 React UI (8–10h):** Form, result cards, states, copy-summary button, language toggle, accessibility basics
+- [ ] **M5 Deploy (3–4h):** Env vars and secrets, hosting, monthly cost estimate
+- [ ] **M6 Showcase (4–6h):** README, demo script, impact framing, reflection, interview prep
+
+## Open questions
+- Can I talk to anyone at a real food pantry or community center?
+- Demo format: live link, recorded video, or both? (Assumed both.)
