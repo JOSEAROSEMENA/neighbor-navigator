@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 # variables win over the file, which is what you want when deployed.
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
-MODEL = os.getenv("CLAUDE_MODEL", "claude-opus-5-5")
+MODEL = os.getenv("CLAUDE_MODEL", "claude-haiku-5-5")  # chosen from evals; see evals/RESULTS.md
 EFFORT = os.getenv("CLAUDE_EFFORT", "low")
 TIMEZONE = os.getenv("APP_TIMEZONE", "America/New_York")
 MAX_TURNS = 5  # safety cap on the tool loop so a confused run can't loop forever
