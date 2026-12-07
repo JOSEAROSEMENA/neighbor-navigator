@@ -41,6 +41,7 @@ def test_guard_drops_invented_ids():
             {"resource_id": "R999", "why_it_matches": "Made up"},
             {"resource_id": "R001", "why_it_matches": "Real"},
             {"resource_id": "R001", "why_it_matches": "Duplicate"},
+            {"resource_id": "", "why_it_matches": "Empty placeholder"},
         ])),
     ])
     result = run_match(INTAKE, client=fake, now=NOW)

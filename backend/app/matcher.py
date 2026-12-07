@@ -166,6 +166,8 @@ def apply_guard(answer):
     matches, dropped, seen = [], [], set()
     for item in answer.get("matches", []):
         resource_id = str(item.get("resource_id", "")).strip()
+        if not resource_id:
+            continue  # an empty placeholder entry, not an invented resource
         if resource_id not in RESOURCES:
             dropped.append(resource_id)
             continue
@@ -176,10 +178,11 @@ def apply_guard(answer):
     return matches[:MAX_MATCHES], dropped
 
 
-def run_match(intake, client=None, now=None):
+def run_match(intake, client=None, now=None, model=None):
     """Run the whole match. Returns a dict ready to send to the browser.
 
-    `client` and `now` can be passed in so tests can use a fake Claude and a fixed time.
+    `client`, `now`, and `model` can be passed in so tests can use a fake Claude
+    and a fixed time, and evals can compare models.
     """
     client = client or anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
     now = now or datetime.now(ZoneInfo(TIMEZONE))
@@ -187,7 +190,7 @@ def run_match(intake, client=None, now=None):
 
     for _ in range(MAX_TURNS):
         response = client.messages.create(
-            model=MODEL,
+            model=model or MODEL,
             max_tokens=16000,
             system=SYSTEM_PROMPT,
             tools=[SEARCH_TOOL],
