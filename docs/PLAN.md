@@ -1,6 +1,6 @@
 # Project Plan: Neighbor Navigator
 
-_Status: **M1–M3 done. Evals: Haiku 5.5 passed 16/16 at ~$0.001 per match. Next: M4 (React UI). M0 notes in progress.**_
+_Status: **M1–M4 done. Evals: Haiku 5.5 passed 16/16 at ~$0.001 per match. React UI working end to end. Next: M5 (Deploy). M0 notes in progress.**_
 
 ## Problem
 Volunteers at the front desk of small food pantries and community centers have trouble matching a client to the right local food, housing, or benefits resource. The information sits in an outdated spreadsheet or in one experienced person's head.
@@ -36,7 +36,7 @@ Volunteers at the front desk of small food pantries and community centers have t
 - [x] **M1 Data (2–3h):** CSV schema + ~40 realistic fake resources in `data/resources.csv`
 - [x] **M2 Backend (6–8h):** FastAPI app, `search_resources` function, Claude tool-use loop, ID validation, error handling, basic tests
 - [x] **M3 Evals (2–3h):** ~15 test queries, including no-match, out-of-area, a Spanish request, and prompt-injection attempts; a run script
-- [ ] **M4 React UI (8–10h):** Form, result cards, states, copy-summary button, language toggle, accessibility basics
+- [x] **M4 React UI (8–10h):** Form, result cards, states, copy-summary button, language toggle, accessibility basics
 - [ ] **M5 Deploy (3–4h):** Env vars and secrets, hosting, monthly cost estimate
 - [ ] **M6 Showcase (4–6h):** README, demo script, impact framing, reflection, interview prep
 
